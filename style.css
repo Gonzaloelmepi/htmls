@@ -1,0 +1,247 @@
+h1 {
+    color: rgb(80, 80, 116);
+    font-family: Tymes-New-roman;
+}
+
+body {
+    background-color: rgb(99, 190, 243, 0.5);
+    margin: 0px;
+}
+
+H3 {
+    color: black;
+}
+
+.azul {
+    color: blue;
+    background-color: black;
+}
+
+div.tarjeta {
+    background-color: rgb(107, 94, 105);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+}
+
+div.tarjeta2 {
+    background-color: rgb(111, 153, 124);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -530px;
+    left: 120px;
+
+}
+
+div.tarjeta3 {
+    background-color: rgb(86, 216, 194);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -1060px;
+    left: 380px;
+
+}
+
+p.text {
+    width: 200px;
+    color: black;
+}
+
+div.tarjeta4 {
+    background-color: rgb(59, 109, 101);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -1590px;
+    left: 640px;
+
+}
+
+div.tarjeta5 {
+    background-color: rgb(49, 201, 82);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -2120px;
+    left: 900px;
+
+}
+
+div.tarjeta6 {
+    background-color: rgb(24, 59, 32);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -2220px;
+    left: -140px;
+
+}
+
+div.tarjeta7 {
+    background-color: rgb(183, 223, 217);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -2750px;
+    left: 120px;
+
+}
+
+div.tarjeta8 {
+    background-color: rgb(35, 93, 170);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -3280px;
+    left: 380px;
+
+}
+
+div.tarjeta9 {
+    background-color: rgb(115, 130, 150);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -3810px;
+    left: 640px;
+
+}
+
+div.tarjeta0 {
+    background-color: rgb(218, 98, 29);
+    margin: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 230px;
+    height: 380px;
+    position: relative;
+    top: -4340px;
+    left: 900px;
+
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+div.columna {
+    background: linear-gradient(45deg, rgb(50, 202, 202), rgb(110, 25, 89));
+    margin: 5px;
+    padding: 10px;
+    border-radius: 10px 0px 10px 0px;
+    display: block;
+    height: 10px;
+    position: relative;
+    border: 2px solid black;
+    text-decoration: black;
+    width: 85%;
+    float: none;
+    box-shadow: 2px 2px 8px 2px rgba(60, 56, 119, 0.6);
+
+}
+
+div.left {
+    background: linear-gradient(-135deg, rgb(123, 235, 210), rgb(44, 116, 211));
+    width: 31.555%;
+    border-right: 5px solid black;
+    height: 100%;
+    overflow: hidden;
+    float: left;
+}
+
+div.center {
+    background: linear-gradient(135deg, rgb(123, 235, 210), rgb(44, 116, 211));
+    height: 100%;
+    width: 67.9%;
+    float: left;
+    overflow: hidden;
+}
+
+a.boton {
+    display: block;
+    overflow: hidden;
+}
+
+a:link,
+a:visited,
+a:hover,
+a:active {
+    color: rgb(56, 56, 75);
+    font-weight: bold;
+}
+
+div.soon {
+    background: linear-gradient(45deg, rgb(50, 202, 202), rgb(110, 25, 89));
+    margin: 5px;
+    padding: 10px;
+    border-radius: 0px 10px 0px 10px;
+    display: block;
+    height: 10px;
+    position: relative;
+    border: 2px solid black;
+    text-decoration: black;
+    width: 85%;
+    float: none;
+    box-shadow: 2px 2px 8px 2px rgba(60, 56, 119, 0.6);
+}
+
+div.trap {
+    background: linear-gradient(45deg, rgb(50, 202, 202), rgb(110, 25, 89));
+    margin: 0px;
+    padding: 10px;
+    border-radius: 100px;
+    border-right-width: 10px;
+    border-left-width: 10px;
+    border-top-width: 10px;
+    position: relative;
+    border: 2px solid black;
+    text-decoration: black;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-bottom: 40px;
+    margin-top: 33px;
+    text-align: center;
+}
+
+p.title {
+    background-color: aquamarine;
+    text-shadow: 2px 2px 8px 2px rgba(60, 56, 119, 0.6);
+    text-align: center;
+    background-size: 50%;
+    border-radius: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 55px;
+    height: 25px;
+    box-shadow: 2px 2px 10px 2px rgba(60, 56, 119, 1);
+    border: 2px #5a4358 solid;
+}
